@@ -1,0 +1,3 @@
+filezilla: link-to-shared-library-in-wrong-package usr/lib/*/libfzclient-*
+filezilla: package-name-doesnt-match-sonames libfzclient-*
+filezilla: no-symbols-control-file usr/lib/*/libfzclient-*
