@@ -1,0 +1,19 @@
+Index: policorp/data/filezilla.desktop
+===================================================================
+--- policorp.orig/data/filezilla.desktop
++++ policorp/data/filezilla.desktop
+@@ -1,5 +1,6 @@
+ [Desktop Entry]
+ Name=FileZilla
++Name[pt_BR]=Cliente FTP
+ GenericName=FTP client
+ GenericName[da]=FTP-klient
+ GenericName[de]=FTP-Client
+@@ -8,6 +9,7 @@ Comment=Download and upload files via FT
+ Comment[da]=Download og upload filer via FTP, FTPS og SFTP
+ Comment[de]=Dateien über FTP, FTPS und SFTP übertragen
+ Comment[fr]=Transférer des fichiers via FTP, FTPS et SFTP
++Comment[pt_BR]=Download e upload de arquivos via FTP, FTPS e SFTP
+ Exec=filezilla
+ Terminal=false
+ Icon=filezilla
