@@ -1,3 +1,9 @@
+filezilla (3.68.Policorp-1-1) stable; urgency=medium
+
+  * Updated in policorp
+
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Fri, 14 Mar 2025 17:04:34 +0000
+
 filezilla (3.68.1-1) unstable; urgency=medium
 
   * New upstream version 3.68.1
